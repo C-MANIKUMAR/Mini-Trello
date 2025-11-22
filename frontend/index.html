@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Mini Trello - Frontend</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mini Trello - Frontend</h1>
+    <div id="userArea"></div>
+  </header>
+  <main>
+    <section id="auth">
+      <h2>Auth</h2>
+      <input id="email" placeholder="you@example.com" />
+      <input id="password" placeholder="password" type="password" />
+      <button id="register">Register</button>
+      <button id="login">Login</button>
+    </section>
+
+    <section id="boards">
+      <h2>Create Board</h2>
+      <input id="boardTitle" placeholder="Board title" />
+      <button id="createBoard">Create</button>
+      <h3>Your Boards</h3>
+      <select id="boardsSelect"></select>
+      <button id="openBoard">Open</button>
+    </section>
+
+    <section id="boardArea" style="display:none">
+      <h2 id="boardName"></h2>
+      <div>
+        <input id="newListTitle" placeholder="List title" />
+        <button id="addList">Add List</button>
+        <button id="refreshRecs">Refresh Recommendations</button>
+      </div>
+      <div id="lists" class="lists"></div>
+      <aside id="recs" class="recs"></aside>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
